@@ -1,0 +1,121 @@
+.home {
+  padding-bottom: 40px;
+}
+
+.home__greeting-section {
+  padding: 0 24px 24px;
+  background: linear-gradient(180deg, rgba(29,185,84,0.15) 0%, transparent 100%);
+}
+
+.home__greeting {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  letter-spacing: -0.03em;
+  padding-top: 4px;
+}
+
+.home__quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+@media (min-width: 1000px) {
+  .home__quick-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.quick-pick {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.1);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  transition: background var(--transition);
+  height: 56px;
+}
+
+.quick-pick:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.quick-pick__img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.quick-pick__name {
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quick-pick__play {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--spotify-green);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.quick-pick__play:hover {
+  background: var(--spotify-green-light);
+  transform: scale(1.06);
+}
+
+.home__body {
+  padding: 24px 24px 0;
+}
+
+.home__trending {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.home__songs-header {
+  display: grid;
+  grid-template-columns: 16px 4fr 3fr 80px;
+  gap: 16px;
+  padding: 0 16px 8px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-secondary);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home__songs-header span:last-child {
+  text-align: right;
+}
+
+.home__songs-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 0 16px 8px;
+}

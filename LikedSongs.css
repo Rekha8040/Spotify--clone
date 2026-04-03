@@ -1,0 +1,111 @@
+.liked-songs-page {
+  padding-bottom: 40px;
+}
+
+.liked-songs__hero {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  padding: 40px 24px 24px;
+  min-height: 280px;
+  background: linear-gradient(180deg, #450af5aa 0%, #4506afaa 40%, transparent 100%);
+}
+
+.liked-songs__cover {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, #450af5, #8e8ee5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.5);
+}
+
+.liked-songs__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 8px;
+}
+
+.liked-songs__type {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.liked-songs__title {
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight: 900;
+  color: var(--text-primary);
+  letter-spacing: -0.04em;
+}
+
+.liked-songs__count {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.liked-songs__actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 24px 16px;
+}
+
+.liked-songs__empty {
+  text-align: center;
+  padding: 60px 24px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.liked-songs__list {
+  padding: 0 24px;
+}
+
+.collection-play-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--spotify-green);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.collection-play-btn:hover:not(:disabled) {
+  background: var(--spotify-green-light);
+  transform: scale(1.06);
+}
+
+.collection-play-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.songs-header {
+  display: grid;
+  grid-template-columns: 16px 4fr 3fr 80px;
+  gap: 16px;
+  padding: 0 16px 8px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-secondary);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.songs-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 0 0 8px;
+}

@@ -1,0 +1,119 @@
+.collection-page {
+  padding-bottom: 40px;
+}
+
+.collection-page__hero {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  padding: 40px 24px 24px;
+  min-height: 280px;
+}
+
+.collection-page__cover {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.5);
+}
+
+.collection-page__cover--album {
+  border-radius: 50%;
+}
+
+.collection-page__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding-bottom: 8px;
+}
+
+.collection-page__type {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.collection-page__name {
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight: 900;
+  color: var(--text-primary);
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.collection-page__desc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.collection-page__info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+.collection-page__owner {
+  font-weight: 700;
+}
+
+.collection-page__dot {
+  color: var(--text-secondary);
+}
+
+.collection-page__actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 24px 16px;
+}
+
+.collection-play-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--spotify-green);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.collection-play-btn:hover {
+  background: var(--spotify-green-light);
+  transform: scale(1.06);
+}
+
+.collection-page__songs {
+  padding: 0 24px;
+}
+
+.songs-header {
+  display: grid;
+  grid-template-columns: 16px 4fr 3fr 80px;
+  gap: 16px;
+  padding: 0 16px 8px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-secondary);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.songs-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 0 0 8px;
+}
